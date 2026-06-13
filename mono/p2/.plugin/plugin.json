@@ -1,0 +1,13 @@
+{
+	"$schema": "https://raw.githubusercontent.com/cyberuni/universal-plugin/refs/heads/main/schema/v1.json",
+	"name": "p2",
+	"description": "p2",
+	"author": {
+		"name": "unional"
+	},
+	"homepage": "https://github.com/cyberuni/universal-plugin",
+	"repository": "https://github.com/cyberuni/universal-plugin",
+	"license": "MIT",
+	"skills": "./skills/",
+	"version": "0.0.0"
+}

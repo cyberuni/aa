@@ -1,0 +1,25 @@
+{
+	"$schema": "https://raw.githubusercontent.com/cyberuni/marketplace/main/.claude-plugin/marketplace.schema.json",
+	"name": "mono",
+	"owner": {
+		"name": "unional",
+		"email": "homawong@gmail.com"
+	},
+	"description": "Mono plugins for research workflows and agent skills",
+	"plugins": [
+		{
+			"name": "p1",
+			"description": "p1",
+			"author": { "name": "unional" },
+			"version": "0.0.0",
+			"source": "./mono/p1"
+		},
+		{
+			"name": "p2",
+			"description": "p2",
+			"author": { "name": "unional" },
+			"version": "0.0.0",
+			"source": "./mono/p2"
+		}
+	]
+}
